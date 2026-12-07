@@ -1,0 +1,4 @@
+{
+  "optimist/starter/v1": {"target":"race_boats","key":["race/id","start/attempt"],"events":{"start_planned":"schedule"}},
+  "optimist/starter/v2": {"target":"race_boats","key":["race/id","start/attempt"],"events":{"warning_signal":"signal","start_signal":"signal","general_recall":"recall","race_start_confirmed":"confirmation"}}
+}

@@ -1,0 +1,29 @@
+{
+  "label": "競技スターター（候補）",
+  "entityId": "スタート設備の運用上の識別子。例えば `starter-1`。",
+  "description": "競技イベントの最小Draftです。",
+  "messages": [
+    {
+      "type": "event",
+      "groups": [
+        "meta",
+        "event"
+      ],
+      "requiredAny": [
+        "event/name"
+      ],
+      "schemaId": "starter:v1",
+      "legacySchema": "starter-v1",
+      "documentedEvents": {
+        "start_planned": {
+          "label": "スタート予定",
+          "description": "スタート予定",
+          "required": []
+        }
+      }
+    }
+  ],
+  "topicAliases": [
+    "sailing/starter/v1"
+  ]
+}

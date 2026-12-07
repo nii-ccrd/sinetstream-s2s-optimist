@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "media-python": {
+      "sha256": "79bcb134236c309a25cdfb071fa0a23d2a65879ee01fba23874bf9d2fb1c830e",
+      "version": "0.1.1"
+    },
+    "umqtt-wss": {
+      "sha256": "e983e50ea6a03f02146436ecb292d2df1c58138f1a16980edc7ff87db17b1b09",
+      "version": "0.1.0"
+    }
+  },
+  "profiles": [
+    "optimist/camera-segment/v1",
+    "optimist/mark/v1",
+    "optimist/mark/v2",
+    "optimist/sailboat/v1",
+    "optimist/starter/v1",
+    "optimist/starter/v2"
+  ],
+  "publishers": [],
+  "settings": [
+    "catalog.json",
+    "mqtt-fixture.json",
+    "templates.json"
+  ],
+  "sport": "optimist",
+  "subscribers": [],
+  "version": "0.1.0"
+}

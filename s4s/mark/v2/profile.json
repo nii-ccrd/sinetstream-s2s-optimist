@@ -1,0 +1,30 @@
+{
+  "label": "マーク・ブイ（IMU拡張案）",
+  "entityId": "マーク番号。`2`はマーク2を指します。番号の意味は`mark/v1`と共通です。",
+  "description": "`mark/v1`の項目群にIMUと姿勢を加えたDraftの構成例です。",
+  "messages": [
+    {
+      "type": "periodic",
+      "groups": [
+        "meta",
+        "gps",
+        "wind",
+        "heading",
+        "imu",
+        "tilt",
+        "vertical"
+      ],
+      "requiredAny": [
+        "gps/lat",
+        "wind/spd",
+        "wind/dir",
+        "imu/ax"
+      ],
+      "schemaId": "mark:v2",
+      "legacySchema": "mark-v2"
+    }
+  ],
+  "topicAliases": [
+    "sailing/mark/v2"
+  ]
+}

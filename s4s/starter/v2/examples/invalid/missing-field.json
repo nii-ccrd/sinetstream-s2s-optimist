@@ -1,0 +1,23 @@
+{
+  "topic": "s4s/v1/optimist/starter/v2/48e41cc5-d063-4db1-a9ff-c87330aefe37/starter-1/event",
+  "payload": [
+    {
+      "n": "meta/boot_id",
+      "vs": "boot-a",
+      "bt": 1796083299
+    },
+    {
+      "n": "meta/seq",
+      "u": "count",
+      "v": 99
+    },
+    {
+      "n": "event/name",
+      "vs": "race_start_confirmed"
+    },
+    {
+      "n": "race/id",
+      "vs": "race-001"
+    }
+  ]
+}

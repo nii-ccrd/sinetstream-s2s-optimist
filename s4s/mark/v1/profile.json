@@ -1,0 +1,25 @@
+{
+  "label": "マーク・ブイ",
+  "entityId": "マーク番号。`1`はマーク1を指し、コースでの役割が変わっても維持します。",
+  "messages": [
+    {
+      "type": "periodic",
+      "groups": [
+        "meta",
+        "gps",
+        "wind",
+        "heading"
+      ],
+      "requiredAny": [
+        "gps/lat",
+        "wind/spd",
+        "wind/dir"
+      ],
+      "schemaId": "mark:v1",
+      "legacySchema": "mark-v1"
+    }
+  ],
+  "topicAliases": [
+    "sailing/mark/v1"
+  ]
+}

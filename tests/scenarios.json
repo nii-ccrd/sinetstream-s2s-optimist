@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "positive and negative S4S examples",
+    "MQTT history and ACL",
+    "recording and clip playback"
+  ],
+  "profiles": [
+    "optimist/camera-segment/v1",
+    "optimist/mark/v1",
+    "optimist/mark/v2",
+    "optimist/sailboat/v1",
+    "optimist/starter/v1",
+    "optimist/starter/v2"
+  ]
+}

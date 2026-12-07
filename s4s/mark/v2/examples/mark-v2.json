@@ -1,0 +1,45 @@
+{
+  "topic": "s4s/v1/optimist/mark/v2/D018/2/periodic",
+  "payload": [
+    {
+      "bt": 1796083200,
+      "n": "meta/boot_id",
+      "vs": "boot-d017-20261201-a"
+    },
+    {
+      "n": "meta/seq",
+      "u": "count",
+      "v": 42
+    },
+    {
+      "n": "gps/lat",
+      "u": "lat",
+      "v": 35.451
+    },
+    {
+      "n": "gps/lon",
+      "u": "lon",
+      "v": 139.651
+    },
+    {
+      "n": "wind/spd",
+      "u": "m/s",
+      "v": 5.1
+    },
+    {
+      "n": "imu/ax",
+      "u": "m/s2",
+      "v": 0.0980665
+    },
+    {
+      "n": "imu/ay",
+      "u": "m/s2",
+      "v": 0.196133
+    },
+    {
+      "n": "imu/az",
+      "u": "m/s2",
+      "v": 9.80665
+    }
+  ]
+}

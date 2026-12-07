@@ -1,0 +1,7 @@
+[
+  [1,12,"starter-1","warning_signal",{"race/id":"R","start/attempt":1}],
+  [2,62,"starter-1","start_signal",{"race/id":"R","start/attempt":1}],
+  [3,65,"starter-1","general_recall",{"race/id":"R","start/attempt":1}],
+  [4,68,"starter-1","warning_signal",{"race/id":"R","start/attempt":2}],
+  [5,71,"starter-1","start_signal",{"race/id":"R","start/attempt":2}]
+]

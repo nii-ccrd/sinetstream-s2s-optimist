@@ -1,0 +1,4 @@
+[
+  {"id":"warning-start","label":"予告からスタートまで","description":"同じレース・試行の予告から実際のスタートまで。","version":1,"key":["session","race/id","start/attempt"],"start":"warning_signal","end":"start_signal","before":8,"after":12,"markers":["start_planned","start_signal"]},
+  {"id":"start","label":"スタート前後","description":"スタート信号と直後の艇の動き。","version":1,"key":["session","race/id","start/attempt"],"start":"start_signal","end":"start_signal","before":10,"after":20,"markers":["start_signal"]}
+]

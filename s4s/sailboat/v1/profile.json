@@ -1,0 +1,24 @@
+{
+  "label": "帆走艇（ヨット）",
+  "entityId": "セイル番号。`0123`のように先頭のゼロを含む文字列として保持します。艇の恒久IDとの分離は未確定です。",
+  "messages": [
+    {
+      "type": "periodic",
+      "groups": [
+        "meta",
+        "gps",
+        "imu",
+        "tilt",
+        "vertical"
+      ],
+      "requiredAny": [
+        "gps/lat",
+        "imu/ax",
+        "tilt/heel",
+        "tilt/forward"
+      ],
+      "schemaId": "boat:v1",
+      "legacySchema": "boat-v1"
+    }
+  ]
+}

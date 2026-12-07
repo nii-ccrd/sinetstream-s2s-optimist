@@ -1,0 +1,62 @@
+{
+  "label": "starter 競技イベント（Draft）",
+  "entityId": "設備ID。",
+  "messages": [
+    {
+      "type": "event",
+      "groups": [
+        "meta",
+        "event"
+      ],
+      "requiredAny": [
+        "event/name"
+      ],
+      "events": {
+        "warning_signal": {
+          "label": "スタート予告",
+          "description": "予告信号を実際に出した時刻。",
+          "required": [
+            "race/id",
+            "start/attempt"
+          ],
+          "optional": [
+            "event/seq"
+          ]
+        },
+        "start_signal": {
+          "label": "スタート",
+          "description": "スタート信号を実際に出した時刻。",
+          "required": [
+            "race/id",
+            "start/attempt"
+          ],
+          "optional": [
+            "event/seq"
+          ]
+        },
+        "general_recall": {
+          "label": "ゼネラルリコール",
+          "description": "この試行のスタートを取り消す信号。",
+          "required": [
+            "race/id",
+            "start/attempt"
+          ],
+          "optional": [
+            "event/seq"
+          ]
+        },
+        "race_start_confirmed": {
+          "label": "スタート成立",
+          "description": "成立したスタート試行の確認。",
+          "required": [
+            "race/id",
+            "start/attempt"
+          ],
+          "optional": [
+            "event/seq"
+          ]
+        }
+      }
+    }
+  ]
+}

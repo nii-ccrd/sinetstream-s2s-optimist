@@ -1,0 +1,38 @@
+{
+  "topic": "s4s/v1/optimist/starter/v1/D021/starter-1/event",
+  "payload": [
+    {
+      "bt": 1796083200,
+      "n": "meta/boot_id",
+      "vs": "boot-d017-20261201-a"
+    },
+    {
+      "n": "meta/seq",
+      "u": "count",
+      "v": 42
+    },
+    {
+      "n": "event/name",
+      "vs": "start_planned"
+    },
+    {
+      "n": "event/seq",
+      "u": "count",
+      "v": 7
+    },
+    {
+      "n": "race/id",
+      "vs": "race-001"
+    },
+    {
+      "n": "start/attempt",
+      "u": "count",
+      "v": 1
+    },
+    {
+      "n": "start/scheduled_epoch",
+      "u": "s",
+      "v": 1796083510
+    }
+  ]
+}
